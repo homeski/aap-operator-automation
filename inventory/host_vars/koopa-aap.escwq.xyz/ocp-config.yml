@@ -26,8 +26,12 @@ ansibleautomationplatform:
     controller:
       disabled: false
     hub:
+      content:
+        replicas: 1
       disabled: false
       name: "{{ name_hub }}"
+      worker:
+        replicas: 1
     eda:
       disabled: true
     mcp:

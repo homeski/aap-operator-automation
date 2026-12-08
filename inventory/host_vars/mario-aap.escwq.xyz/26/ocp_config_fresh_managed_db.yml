@@ -51,8 +51,6 @@ ansibleautomationplatform:
         replicas: 1
       db_fields_encryption_secret: "{{ name_hub }}-encryption-secret"
       disabled: false
-      gunicorn_api_workers: 1
-      gunicorn_content_workers: 1
       name: "{{ name_hub }}"
       worker:
         replicas: 1

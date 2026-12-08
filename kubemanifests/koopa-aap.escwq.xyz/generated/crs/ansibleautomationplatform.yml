@@ -17,6 +17,8 @@ spec:
     FEATURE_DASHBOARD_COLLECTION_ENABLED: true
     FEATURE_POLICY_AS_CODE_ENABLED: true
   hub:
+    content:
+      replicas: 1
     disabled: false
     file_storage_access_mode: ReadWriteOnce
     file_storage_storage_class: lvms-vg1
@@ -24,6 +26,8 @@ spec:
     no_log: true
     postgres_storage_class: lvms-vg1
     redis_storage_class: lvms-vg1
+    worker:
+      replicas: 1
   mcp:
     allow_write_operations: true
     bundle_cacert_secret: koopa-gateway-mcp-ca-bundle
